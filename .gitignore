@@ -1,0 +1,40 @@
+# ==========================================
+# PEPIN - Generated Files
+# ==========================================
+
+# Object files
+*.o
+
+# Compiled kernel / executables
+kernel
+bootsect
+shell
+task1
+task2
+cat
+kill
+
+# Disk images generated during development
+floppyA
+*.img
+*.iso
+
+# Temporary / backup files
+*.bak
+*.tmp
+*.swp
+
+# Logs generated during demos
+demo_log.txt
+demo_log.txt.txt
+
+# Build directories
+build/
+dist/
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store

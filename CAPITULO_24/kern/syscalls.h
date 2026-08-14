@@ -1,0 +1,7 @@
+/* CAPITULO_24/kern/syscalls.h */
+
+void sys_exit(int);
+int sys_open(char*);
+char* sys_sbrk(int);
+int sys_exec(char *, char **);
+int sys_console_read(char*);
