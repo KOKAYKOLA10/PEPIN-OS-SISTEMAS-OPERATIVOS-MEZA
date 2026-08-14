@@ -7,7 +7,7 @@
 ![Lenguajes](https://img.shields.io/badge/lenguajes-C%20%7C%20NASM-orange)
 ![Emulador](https://img.shields.io/badge/emulador-QEMU-purple)
 
-## 📌 Descripción
+##  Descripción
 
 **PEPIN** es un sistema operativo educativo desarrollado de forma incremental para la arquitectura **x86 de 32 bits**, como proyecto de la asignatura de **Sistemas Operativos**.
 
@@ -15,7 +15,7 @@ El proyecto parte de un sector de arranque mínimo y evoluciona progresivamente 
 
 La implementación se documenta mediante código fuente, informes por capítulo y evidencias de ejecución en **QEMU**.
 
-## 👤 Autor
+##  Autor
 
 - **Alumno:** Marcus Geuseppe Meza Zamalloa
 - **Código:** 184206
@@ -24,7 +24,7 @@ La implementación se documenta mediante código fuente, informes por capítulo 
 - **Periodo:** 2026-I
 - **Lugar:** Cusco, Perú
 
-## 🎯 Objetivo
+##  Objetivo
 
 Diseñar, implementar y documentar de manera incremental un núcleo de sistema operativo de 32 bits para x86, integrando subsistemas fundamentales como:
 
@@ -42,7 +42,7 @@ Diseñar, implementar y documentar de manera incremental un núcleo de sistema o
 - Intérprete de comandos.
 - Comunicación entre procesos mediante señales.
 
-## 🧩 Evolución del proyecto
+##  Evolución del proyecto
 
 | Capítulo | Tema principal |
 |---|---|
@@ -72,7 +72,7 @@ Diseñar, implementar y documentar de manera incremental un núcleo de sistema o
 
 > **Nota:** el material entregado/documentado actualmente enumera los capítulos II–VI y VIII–XXV; el capítulo VII no aparece en el informe ni en el paquete de informes disponible.
 
-## 🛠️ Herramientas y tecnologías
+##  Herramientas y tecnologías
 
 - **NASM** — ensamblador para rutinas de bajo nivel.
 - **GCC (`-m32`, freestanding)** — compilación del núcleo y programas de usuario.
@@ -82,26 +82,26 @@ Diseñar, implementar y documentar de manera incremental un núcleo de sistema o
 - **GRUB2 / `grub-mkrescue`** — generación y arranque de imágenes ISO.
 - **dd** — manipulación de imágenes de disco a nivel de bloques.
 
-## 📁 Estructura del repositorio
+##  Estructura del repositorio
 
 ```text
 PEPIN-OS-SISTEMAS-OPERATIVOS-MEZA/
-│
-├── CAPITULO_2/
-├── CAPITULO_3/
-├── CAPITULO_4/
-├── CAPITULO_5/
-├── CAPITULO_6/
-├── CAPITULO_8/
-├── ...
-├── CAPITULO_25/
-│
-├── DOCUMENTACION/
-│   ├── SO.2026-I_MEZA_ZAMALLOA_PEPIN.pdf
-│   ├── S0_2026-I_MEZA_ZAMALLOA_PEPIN_INFORMES.zip
-│   └── SO_2026-I_MEZA_ZAMALLOA_SO-PEPIN.rar
-│
-└── README.md
+
+ CAPITULO_2/
+ CAPITULO_3/
+ CAPITULO_4/
+ CAPITULO_5/
+ CAPITULO_6/
+ CAPITULO_8/
+ ...
+ CAPITULO_25/
+
+ DOCUMENTACION/
+    SO.2026-I_MEZA_ZAMALLOA_PEPIN.pdf
+    S0_2026-I_MEZA_ZAMALLOA_PEPIN_INFORMES.zip
+    SO_2026-I_MEZA_ZAMALLOA_SO-PEPIN.rar
+
+ README.md
 ```
 
 ### ¿Qué contiene cada capítulo?
@@ -122,7 +122,7 @@ userland/
 
 La composición exacta varía según la etapa de desarrollo.
 
-## 📚 Documentación
+##  Documentación
 
 La carpeta `DOCUMENTACION/` concentra los materiales complementarios del proyecto:
 
@@ -132,7 +132,7 @@ La carpeta `DOCUMENTACION/` concentra los materiales complementarios del proyect
 
 Los informes explican los objetivos, fundamentos, implementación, fragmentos de código y evidencias de ejecución de cada etapa.
 
-## ▶️ Ejecución
+##  Ejecución
 
 El proyecto utiliza **Makefiles** para automatizar la compilación de las diferentes etapas.
 
@@ -147,49 +147,40 @@ make
 
 > Los comandos exactos pueden variar entre capítulos debido a la evolución de la arquitectura del proyecto.
 
-## 🧠 Arquitectura conceptual
+##  Arquitectura conceptual
 
 ```text
                   PEPIN
-                    │
-        ┌───────────┴───────────┐
-        │                       │
+
      Hardware                Usuario
-        │                       │
-        ▼                       ▼
-   ┌─────────┐           ┌─────────────┐
-   │   x86   │           │  userland   │
-   └────┬────┘           └──────┬──────┘
-        │                       │
-        ▼                       │
-   ┌─────────────┐              │
-   │    Kernel   │◄─────────────┘
-   ├─────────────┤
-   │ GDT / IDT   │
-   │ Syscalls    │
-   │ Memoria     │
-   │ Scheduling  │
-   │ ATA / EXT2  │
-   │ ELF / GRUB2 │
-   │ Consola     │
-   │ Señales     │
-   └─────────────┘
-        │
-        ▼
+
+      x86                userland
+
+       Kernel
+
+    GDT / IDT
+    Syscalls
+    Memoria
+    Scheduling
+    ATA / EXT2
+    ELF / GRUB2
+    Consola
+    Señales
+
       QEMU
 ```
 
-## 📈 Progresión
+##  Progresión
 
 El desarrollo sigue una estrategia incremental: cada capítulo agrega una capacidad al núcleo anterior. De esta manera, el proyecto permite observar cómo un programa de arranque mínimo evoluciona hacia un sistema operativo educativo con gestión de memoria, procesos, archivos, ejecutables, consola y comunicación entre procesos.
 
-## 📄 Informe técnico
+##  Informe técnico
 
 El informe general documenta el desarrollo completo del proyecto y presenta, para cada capítulo, el objetivo, la implementación, código representativo y evidencia de funcionamiento en QEMU.
 
-## 🔗 Repositorio
+##  Repositorio
 
-**GitHub:**  
+**GitHub:**
 https://github.com/KOKAYKOLA10/PEPIN-OS-SISTEMAS-OPERATIVOS-MEZA
 
 ---
